@@ -85,18 +85,14 @@ nav [aria-current="page"]{text-decoration:underline;text-underline-offset:.35em}
 .home-links{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1.2rem}
 @media(max-width:42rem){.page-grid,.home-links{grid-template-columns:1fr}}
 
-.academic-home{max-width:56rem}
-.academic-intro{margin-bottom:1.55rem}
-.academic-intro h1{font-family:var(--serif);font-weight:500;letter-spacing:-.03em;margin-bottom:.3rem}
-.academic-intro .role{margin:0;color:var(--muted)}
-.academic-panorama{position:relative;overflow:hidden;height:clamp(5rem,10vw,8rem);margin-bottom:1.3rem;background:#27475e}
-.academic-panorama img{position:static;width:100%;height:100%;object-fit:cover;object-position:center 55%}
-.academic-row{display:grid;grid-template-columns: minmax(10rem,1fr) minmax(0,3fr);gap:1.5rem;border-top:1px solid var(--line);padding:1.5rem 0}
-.academic-row h2{font-size:1.3rem}
-.academic-row p{margin:0 0 .65rem}
-.academic-row p:last-child{margin-bottom:0}
-@media(max-width:38rem){.academic-row{grid-template-columns:1fr;gap:.55rem}}
-
-.biography-main{display:grid;grid-template-columns:minmax(0,1fr) clamp(7rem,12vw,9rem);gap:clamp(1rem,3vw,2rem);align-items:start}
+.academic-home{max-width:49rem;padding-block:clamp(1rem,3vh,1.8rem) .75rem}
+.academic-intro{display:grid;grid-template-columns:minmax(0,1fr) 4.25rem;align-items:start;gap:1rem;margin-bottom:.9rem}
+.academic-intro h1{font-size:clamp(1.95rem,4vw,2.85rem);margin:0 0 .28rem}
+.academic-intro .role{font-size:1rem;line-height:1.4;margin:0;color:var(--muted)}
 .profile-portrait{display:block;width:100%;height:auto}
-@media(max-width:35rem){.biography-main{grid-template-columns:1fr}.profile-portrait{grid-row:1;width:min(100%,8rem)}}
+.academic-row{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1rem;border-top:1px solid var(--line);padding:.55rem 0}
+.academic-row h2{font-size:1.17rem}
+.academic-row p{margin:0;line-height:1.48}
+.academic-panorama{position:relative;overflow:hidden;height:clamp(2rem,7vh,4.5rem);margin-top:.65rem;background:#27475e}
+.academic-panorama img{position:static;width:100%;height:100%;object-fit:cover;object-position:center 55%}
+@media(max-width:34rem){.academic-home{width:calc(100% - 1.5rem)}.academic-intro{grid-template-columns:minmax(0,1fr) 3.5rem;gap:.65rem}.academic-row{grid-template-columns:1fr;gap:.15rem}.topbar nav{gap:.15rem .65rem}}
