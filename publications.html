@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Publications | Kevin S. Kertechian</title><meta name="description" content="Publication catalogue, selected journal metrics and poetry."><link rel="stylesheet" href="site.css"><style>
+.publication-overview{margin:.35rem 0 0;max-width:70ch}
 .publication-reading{margin:.75rem 0 .4rem}
 .publication-reading summary{width:fit-content}
-.publication-notes{margin:.65rem 0 0;padding:1rem;background:#fbf1e7;border-radius:.7rem;max-width:76ch}
-.publication-notes p{margin:0 0 .6rem}
+.publication-notes{margin:.4rem 0 0;max-width:70ch}
 .publication-notes dl{margin:0;display:grid;grid-template-columns:9rem 1fr;gap:.45rem .8rem}
 .publication-notes dt{font-weight:650}
 .publication-notes dd{margin:0}
@@ -11,24 +11,24 @@
 @media(max-width:34rem){.publication-notes dl{grid-template-columns:1fr}}
 </style></head>
 <body><a class="skip" href="#main">Skip to content</a><header class="topbar"><div class="wrap"><a class="brand" href="index.html">Kevin S. Kertechian</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html" aria-current="page">Publications</a><a href="teaching.html">Teaching</a><a href="contact.html">Contact</a></nav></div></header>
-<main id="main" class="wrap page"><h1>Publications</h1><p class="lede">Browse selected work below, expand the catalogue for more references, or <a href="https://scholar.google.com/citations?user=0ikw924AAAAJ&amp;hl=en">view my Google Scholar profile</a>.</p><div class="site-content" style="padding-block:0"><section class="poem-feature" aria-labelledby="poem-card-title">
+<main id="main" class="wrap page"><h1>Publications</h1><p><a href="https://scholar.google.com/citations?user=0ikw924AAAAJ&amp;hl=en">Google Scholar</a></p><div class="site-content" style="padding-block:0"><section class="poem-feature" aria-labelledby="poem-card-title">
     <span class="poem-bubble" aria-hidden="true">“</span>
     <div class="poem-copy">
       <h2 id="poem-card-title">The Productive Silence</h2>
       <p>Kevin Sevag Kertechian and Rayane Elidrissi</p>
     </div>
     <a class="poem-trigger" id="read-poem" href="https://www.emerald.com/aaaj/article-pdf/39/6/1065/11812448/aaaj-08-2026-365en.pdf" aria-haspopup="dialog">Read the poem</a>
-  </section></div><section class="card block"><h2>Journal rankings and impact factors</h2><p>2025 figures for selected journals in the catalogue. The Journal Impact Factor is a Clarivate journal-level metric. A SCImago quartile applies to a subject category.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Journal metrics"><table class="metric-table"><thead><tr><th scope="col">Journal</th><th scope="col">2025 Impact Factor</th><th scope="col">2025 SCImago quartile</th></tr></thead><tbody>
+  </section></div><div class="block"><section class="content" id="publications">
+    <h2>Selected publications</h2>
+    <div class="metrics" id="metrics" hidden></div>
+    <ul class="publications" id="selected" aria-label="Selected publications"></ul>
+    <details id="catalogue" hidden><summary>Full publication list</summary><ul class="publications" id="other"></ul></details>
+    <noscript><p><a href="https://scholar.google.com/citations?user=0ikw924AAAAJ&amp;hl=en">View publications on Google Scholar</a></p></noscript>
+  </section></div><details class="block"><summary>Journal rankings and impact factors</summary><p>2025 figures for selected journals in the catalogue. The Journal Impact Factor is a Clarivate journal-level metric. A SCImago quartile applies to a subject category.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Journal metrics"><table class="metric-table"><thead><tr><th scope="col">Journal</th><th scope="col">2025 Impact Factor</th><th scope="col">2025 SCImago quartile</th></tr></thead><tbody>
 <tr><th scope="row">International Journal of Information Management</th><td><a href="https://www.ooir.org/j.php?issn=0268-4012">31.0</a></td><td><a href="https://www.scimagojr.com/journalrank.php?category=1710&amp;year=2025">Q1 · Information Systems</a></td></tr>
 <tr><th scope="row">Accounting, Auditing &amp; Accountability Journal</th><td><a href="https://www.emeraldgrouppublishing.com/journal/aaaj">2.7</a></td><td><a href="https://www.scimagojr.com/journalsearch.php?q=130105&amp;tip=sid">Q1 · Economics, Econometrics and Finance (miscellaneous)</a></td></tr>
 <tr><th scope="row">International Journal of Public Sector Management</th><td><a href="https://www.emeraldgrouppublishing.com/journal/ijpsm">2.5</a></td><td><a href="https://www.scimagojr.com/journalsearch.php?q=20053&amp;tip=sid">Q1 · Political Science and International Relations</a></td></tr>
-</tbody></table></div></section><div class="block"><section class="content" id="publications">
-    <h2>Publication catalogue</h2><p>Open the reading notes for a short overview and ideas for research and practice. Where a publisher PDF is available here, you can preview its first page.</p>
-    <div class="metrics" id="metrics" hidden></div>
-    <ul class="publications" id="selected" aria-label="Selected publications"></ul>
-    <details id="catalogue" hidden><summary>More publications</summary><ul class="publications" id="other"></ul></details>
-    <noscript><p><a href="https://scholar.google.com/citations?user=0ikw924AAAAJ&amp;hl=en">View publications on Google Scholar</a></p></noscript>
-  </section></div><dialog class="poem-dialog" id="poem-dialog" aria-labelledby="poem-title">
+</tbody></table></div></details><dialog class="poem-dialog" id="poem-dialog" aria-labelledby="poem-title">
   <div class="poem-dialog-bar">
     <h2 id="poem-title">The Productive Silence</h2>
     <form method="dialog"><button class="poem-close" autofocus>Close</button></form>
@@ -70,11 +70,9 @@ function publicationNotes(publication) {
   const panel = document.createElement('details');
   panel.className = 'publication-reading';
   const heading = document.createElement('summary');
-  heading.textContent = 'Overview and relevance';
+  heading.textContent = 'Why read it?';
   const body = document.createElement('div');
   body.className = 'publication-notes';
-  const overview = document.createElement('p');
-  overview.textContent = publication.overview;
   const uses = document.createElement('dl');
   for (const [label, value] of [['For researchers', publication.researchUse], ['For practitioners', publication.practiceUse]]) {
     const term = document.createElement('dt');
@@ -83,7 +81,7 @@ function publicationNotes(publication) {
     description.textContent = value;
     uses.append(term, description);
   }
-  body.append(overview, uses);
+  body.append(uses);
   panel.append(heading, body);
   return panel;
 }
@@ -100,7 +98,10 @@ function renderPublications(list, entries) {
     const source = document.createElement('span');
     source.className = 'meta';
     source.textContent = [publication.journal, !publication.journal?.includes(String(publication.year)) && publication.year].filter(Boolean).join(' · ');
-    item.append(title, authors, source);
+    const overview = document.createElement('p');
+    overview.className = 'publication-overview';
+    overview.textContent = publication.overview;
+    item.append(title, authors, source, overview);
     if (publication.preview) {
       const preview = document.createElement('button');
       preview.type = 'button';
