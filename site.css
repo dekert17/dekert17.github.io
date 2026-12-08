@@ -97,6 +97,6 @@ nav [aria-current="page"]{text-decoration:underline;text-underline-offset:.35em}
 .academic-row p:last-child{margin-bottom:0}
 @media(max-width:38rem){.academic-row{grid-template-columns:1fr;gap:.55rem}}
 
-.biography-main{display:grid;grid-template-columns:minmax(0,1fr) clamp(6.5rem,15vw,9rem);gap:1.2rem;align-items:start}
+.biography-main{display:grid;grid-template-columns:minmax(0,1fr) clamp(12rem,24vw,17rem);gap:clamp(1rem,3vw,2rem);align-items:start}
 .profile-portrait{display:block;width:100%;height:auto;border-radius:.4rem}
-@media(max-width:30rem){.biography-main{grid-template-columns:1fr}.profile-portrait{grid-row:1;width:7.5rem}}
+@media(max-width:35rem){.biography-main{grid-template-columns:1fr}.profile-portrait{grid-row:1;width:min(100%,14rem)}}
