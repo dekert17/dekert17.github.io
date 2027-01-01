@@ -1,6 +1,6 @@
 :root{--background:#fffaf5;--white:#fffaf5;--ink:#342b29;--muted:#6d5b53;--accent:#a64b37;--blue:#a64b37;--blue-dark:#843a2b;--pale:#f5e8dc;--line:#e6d6c9;--lime:#fff2df;--paper:#fffdf9;--peach:#f2e1d3}
 .topbar{background:rgba(255,250,245,.97)}
-.monogram{background:#263de6}
+.monogram{background:var(--blue)}
 .home-hero,.hero{background:radial-gradient(ellipse at 85% 43%,#edd0b75e 0,transparent 58%),linear-gradient(180deg,#fffdf9 0,#fff5e9 100%)}
 .home-copy .eyebrow,.hero .eyebrow{letter-spacing:.085em}
 .portrait-frame{border-radius:18px;background:#ead5c4;box-shadow:0 12px 35px #58372812}
