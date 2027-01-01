@@ -152,6 +152,27 @@
     .credentials span{font-size:.8rem;color:#bcc3cf}
     .about-links{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.5rem;font-size:.875rem;color:#e3e8f7}
     .about-links a{text-decoration-color:#7885a1}
+    .research-publications{margin-top:4.5rem;padding-top:3rem;border-top:1px solid #45505e}
+    .publications-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:3rem;margin-bottom:2.2rem}
+    .publications-heading .eyebrow{margin-bottom:.8rem}
+    .publications-heading h3{max-width:22ch;font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.13}
+    .publications-heading>p{max-width:28rem;font-size:1rem;color:#d4d8e1}
+    .publication-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+    .publication-card{min-width:0;display:flex;flex-direction:column}
+    .publication-cover{position:relative;display:block;height:355px;padding:1.4rem 1.7rem 2.8rem;border-radius:7px;background:#e8ecf5;text-decoration:none;overflow:hidden}
+    .publication-cover img{height:100%;width:100%;min-height:0;min-width:0;object-fit:contain;filter:drop-shadow(0 8px 11px #17202e28);transition:transform .25s ease}
+    .publication-cover:hover img{transform:translateY(-4px)}
+    .publication-cover:focus-visible{outline-color:#c3cef9}
+    .publication-preview-label{position:absolute;bottom:.65rem;left:1rem;right:1rem;text-align:center;color:#46516b;font-size:.8rem;line-height:1.4}
+    .publication-copy{padding:1.4rem .1rem 0;flex:1;display:flex;flex-direction:column;align-items:flex-start}
+    .publication-topic{color:#c3cef9;font-size:.875rem;line-height:1.5;margin-bottom:.75rem}
+    .publication-copy h4{font-size:1.1rem;letter-spacing:-.02em;line-height:1.4;font-weight:500;margin:0 0 .75rem}
+    .publication-authors{color:#c3cad7;font-size:.875rem;line-height:1.5;margin-bottom:.75rem}
+    .publication-journal{color:#fff;font-size:.875rem;line-height:1.5;margin-bottom:.75rem}
+    .publication-summary{color:#d4d8e1;font-size:.95rem;line-height:1.65;margin-bottom:1.25rem}
+    .publication-link{margin-top:auto;color:#fff;text-decoration-color:#91a2d0;font-size:.875rem;font-weight:600}
+    .publication-link:focus-visible{outline-color:#c3cef9}
+    .publication-note{margin-top:1.8rem;color:#b9c3d4;font-size:.8rem;line-height:1.6;max-width:78ch}
     .faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:6rem}
     .faq-intro .eyebrow{color:var(--blue);margin-bottom:1rem}
     .faq-intro h2{max-width:11ch}
@@ -219,6 +240,7 @@
       .manifesto{gap:2rem;grid-template-columns:.4fr 1fr}.section{padding-block:4.7rem}.offers{gap:.8rem}.offer{padding:1.3rem}.offer h3{font-size:1.4rem}.offer-description{font-size:.875rem;min-height:6rem}
       .offer-tag{font-size:.7rem}.offer-top{align-items:flex-start;gap:.5rem}.offer-price strong{font-size:1.75rem}.offer li{font-size:.85rem}
       .audience-panel{padding:2rem}.method-grid{gap:1.2rem}.about-layout{gap:2.5rem}.about-bio{font-size:.95rem}.contact-layout{gap:2rem}.contact-form{padding:1.5rem}.form-grid{gap:.9rem}.contact-mail{font-size:.9rem}
+      .publication-grid{gap:1.1rem}.publication-cover{height:300px;padding:1.2rem 1rem 2.8rem}.publications-heading{gap:2rem}.publications-heading>p{max-width:23rem}
     }
     @media(max-width:740px){
       .wrap{width:calc(100% - 2.5rem)}.nav{height:74px}.menu-toggle{display:flex}.brand-sub{font-size:.65rem}.brand-name{font-size:1rem}
@@ -236,6 +258,7 @@
       .audience-layout,.about-layout,.faq-layout,.contact-layout{grid-template-columns:1fr;gap:2rem}.audience-intro h2{max-width:15ch}.audience-tabs{margin-top:1.4rem}.audience-panel{padding:1.8rem;min-height:0}
       .audience-panel h3{font-size:1.8rem}.panel-label{margin-bottom:1.5rem}.method{margin-top:3rem;padding-top:2.4rem}.method-head{display:block}.method-head p{margin-top:.5rem}.method-grid{grid-template-columns:1fr 1fr;gap:1.5rem}
       .about-layout{gap:2.6rem}.about-section h2{font-size:2.7rem;max-width:15ch}.about-bio{font-size:1rem}.credentials{gap:1rem}.faq-intro h2{max-width:15ch}.faq summary{font-size:1rem}
+      .research-publications{margin-top:3rem;padding-top:2.3rem}.publications-heading{display:block;margin-bottom:1.8rem}.publications-heading h3{font-size:2rem;max-width:23ch}.publications-heading>p{margin-top:1.25rem;max-width:33rem}.publication-grid{grid-template-columns:1fr;gap:2.6rem}.publication-card{max-width:32rem;width:100%;margin-inline:auto}.publication-cover{height:365px;padding:1.4rem 1.5rem 2.8rem}.publication-copy{padding-top:1.2rem}.publication-copy h4{font-size:1.2rem}.publication-link{margin-top:0}.publication-note{margin-top:2rem}
       .contact-copy h2{max-width:15ch}.contact-aside{margin-top:1.8rem;padding-top:1rem}.contact-copy>p{max-width:30rem}.contact-mail{margin-top:1.4rem}.contact-form{padding:1.4rem}
       .footer{padding-block:2rem}.footer-top{align-items:flex-start;flex-direction:column;gap:1.5rem}.footer-links{gap:1rem 1.5rem}.footer-bottom{flex-direction:column;gap:.7rem;margin-top:1.5rem}
       .back-top{right:1rem;bottom:1rem}.legal-dialog{padding:1.5rem}
@@ -399,6 +422,57 @@
           <div class="about-links"><a href="https://www.kevinkertechian.com/" data-i18n="academicLink">Mon parcours académique</a><a href="https://www.kevinkertechian.com/publications.html" data-i18n="publicationsLink">Mes publications</a></div>
         </div>
       </div>
+      <section class="wrap research-publications" id="publications-ia" aria-labelledby="publications-ai-title">
+        <div class="publications-heading reveal">
+          <div><span class="eyebrow" data-i18n="papersEyebrow">Publications scientifiques</span><h3 id="publications-ai-title" data-i18n="papersTitle">L’IA au travail, au cœur de mes recherches.</h3></div>
+          <p data-i18n="papersIntro">Des travaux publiés pour éclairer l’adoption de l’IA, la transparence des décisions et le technostress.</p>
+        </div>
+        <div class="publication-grid">
+          <article class="publication-card reveal">
+            <a class="publication-cover" href="articles/technostress-ia.webp" target="_blank" rel="noopener noreferrer" aria-labelledby="preview-technostress title-technostress">
+              <img src="articles/technostress-ia.webp" alt="" width="976" height="1300" loading="lazy" decoding="async">
+              <span class="publication-preview-label" id="preview-technostress" data-i18n="paperEnlarge">Agrandir la première page</span>
+            </a>
+            <div class="publication-copy">
+              <p class="publication-topic" data-i18n="paperTechTopic">Technostress & IA · 194 articles analysés</p>
+              <h4 id="title-technostress">Technostress in the age of digital transformation and AI: A bibliometric–systematic literature review for HRM research</h4>
+              <p class="publication-authors">Rayane Elidrissi & Kevin S. Kertechian</p>
+              <p class="publication-journal">International Journal of Information Management<br><span data-i18n="paperTechDate">Elsevier · 2027, en ligne en 2026</span></p>
+              <p class="publication-summary" data-i18n="paperTechSummary">Une synthèse des recherches sur le technostress pour mieux comprendre les exigences du travail numérique et de l’IA.</p>
+              <a class="publication-link" href="https://doi.org/10.1016/j.ijinfomgt.2026.103146" target="_blank" rel="noopener noreferrer" data-i18n="paperRead">Consulter l’article</a>
+            </div>
+          </article>
+          <article class="publication-card reveal">
+            <a class="publication-cover" href="articles/chatgpt-dubai-auteur.webp" target="_blank" rel="noopener noreferrer" aria-labelledby="preview-dubai title-dubai">
+              <img src="articles/chatgpt-dubai-auteur.webp" alt="" width="1005" height="1300" loading="lazy" decoding="async">
+              <span class="publication-preview-label" id="preview-dubai" data-i18n="paperAuthorPreview">Agrandir · version auteur</span>
+            </a>
+            <div class="publication-copy">
+              <p class="publication-topic" data-i18n="paperDubaiTopic">Adoption de l’IA · 651 agents publics à Dubaï</p>
+              <h4 id="title-dubai">Assessing employees’ readiness for AI: the case of ChatGPT in the Dubai Government</h4>
+              <p class="publication-authors">Lama Blaique, Kevin S. Kertechian & Assad Farah</p>
+              <p class="publication-journal">International Journal of Public Sector Management<br>Emerald · 2026</p>
+              <p class="publication-summary" data-i18n="paperDubaiSummary">Une étude de la préparation des agents publics à ChatGPT, entre optimisme, inconfort et sentiment d’insécurité.</p>
+              <a class="publication-link" href="https://doi.org/10.1108/IJPSM-08-2025-0376" target="_blank" rel="noopener noreferrer" data-i18n="paperRead">Consulter l’article</a>
+            </div>
+          </article>
+          <article class="publication-card reveal">
+            <a class="publication-cover" href="articles/transparence-equite-ia.webp" target="_blank" rel="noopener noreferrer" aria-labelledby="preview-reciprocity title-reciprocity">
+              <img src="articles/transparence-equite-ia.webp" alt="" width="920" height="1300" loading="lazy" decoding="async">
+              <span class="publication-preview-label" id="preview-reciprocity" data-i18n="paperEnlarge">Agrandir la première page</span>
+            </a>
+            <div class="publication-copy">
+              <p class="publication-topic" data-i18n="paperFairnessTopic">Transparence & équité · 300 salariés interrogés</p>
+              <h4 id="title-reciprocity">Reciprocity in the Age of Algorithms: How AI Transparency and Fairness Drive Engagement and Autonomy</h4>
+              <p class="publication-authors">Rayane Elidrissi & Kevin S. Kertechian</p>
+              <p class="publication-journal">Relations industrielles / Industrial Relations<br>Université Laval · 2025</p>
+              <p class="publication-summary" data-i18n="paperFairnessSummary">Le rôle de la transparence et de l’équité perçues des outils RH fondés sur l’IA dans l’autonomie et l’engagement au travail.</p>
+              <a class="publication-link" href="https://doi.org/10.7202/1126110ar" target="_blank" rel="noopener noreferrer" data-i18n="paperRead">Consulter l’article</a>
+            </div>
+          </article>
+        </div>
+        <p class="publication-note" data-i18n="papersNote">Aperçus des premières pages : versions éditeur pour Elsevier et Relations industrielles, version auteur pour l’article de Dubaï. Chaque lien renvoie vers la publication dans la revue.</p>
+      </section>
     </section>
     <section class="section" aria-labelledby="faq-title">
       <div class="wrap faq-layout">
@@ -486,6 +560,12 @@
       aboutBio2:'My research examines vulnerabilities at work, careers, appearance and the use of AI in organisations.',
       aboutBio3:'In my work with teams, I connect these questions to their everyday situations: understanding what is at stake, experimenting and discussing it together.',
       credentialPhd:'PhD · 2017',credentialField:'HR & organisational behaviour',academicLink:'My academic background',publicationsLink:'My publications',
+      papersEyebrow:'Research publications',papersTitle:'AI at work, at the heart of my research.',papersIntro:'Published research to inform AI adoption, decision transparency and technostress.',
+      paperEnlarge:'Enlarge the first page',paperAuthorPreview:'Enlarge · author manuscript',paperRead:'View the article',
+      paperTechTopic:'Technostress & AI · 194 articles reviewed',paperTechDate:'Elsevier · 2027, online in 2026',paperTechSummary:'A synthesis of technostress research to better understand the demands of digital and AI-enabled work.',
+      paperDubaiTopic:'AI adoption · 651 public employees in Dubai',paperDubaiSummary:'A study of public employees’ readiness for ChatGPT, including optimism, discomfort and insecurity.',
+      paperFairnessTopic:'Transparency & fairness · 300 employees surveyed',paperFairnessSummary:'The role of perceived transparency and fairness in AI-based HR tools in employee autonomy and engagement.',
+      papersNote:'First-page previews: publisher versions for Elsevier and Relations industrielles, the author manuscript for the Dubai article. Each link leads to the journal publication.',
       faqEyebrow:'Before we start',faqTitle:'A few<br><em>answers.</em>',
       faq1q:'Do we need prior experience with AI?',faq1a:'No. The initial discussion helps establish your team’s knowledge and current practices. The programme and exercises are then adapted to that starting point.',
       faq2q:'Can we work on our own cases?',faq2a:'Yes. We choose relevant situations and materials together. Confidential information is removed or replaced with examples before any external tool is used.',
@@ -585,3 +665,4 @@
   </script>
 </body>
 </html>
+
